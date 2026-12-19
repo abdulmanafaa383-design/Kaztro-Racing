@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Kaztro Racing</string>
+    <string name="title_activity_main">Kaztro Racing</string>
+    <string name="package_name">com.kaztro.racing</string>
+    <string name="custom_url_scheme">com.kaztro.racing</string>
+</resources>
